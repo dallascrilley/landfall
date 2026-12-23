@@ -120,7 +120,7 @@ saw.
 
 ## Quickstart
 
-Executed verbatim on a clean clone. Requires Node ≥ 22.12 and pnpm 11. Nothing
+Executed verbatim on a clean clone. Requires Node ≥ 22.23.4 and pnpm 11. Nothing
 reaches the network past `pnpm install`; no WordPress site and no credentials
 are involved.
 

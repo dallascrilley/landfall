@@ -4,7 +4,7 @@ Thanks for taking a look. Issues and pull requests are welcome.
 
 ## Setup
 
-Requires Node ≥ 22.12 and pnpm 11 (pinned in `packageManager`).
+Requires Node ≥ 22.23.4 and pnpm 11 (pinned in `packageManager`).
 
 ```bash
 git clone https://github.com/dallascrilley/landfall.git
